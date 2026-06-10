@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Siloz 技术支持</title>
+    <meta name="description" content="Siloz 技术支持：录音权限、本机分析、隐私设置、数据清理和常见问题排查。">
+    <meta property="og:title" content="Siloz 技术支持">
+    <meta property="og:description" content="Siloz 录音、分析、隐私设置和数据清理的常见问题排查。">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <a class="brand" href="./support.html" aria-label="Siloz 技术支持">
+            <span class="brand-mark" aria-hidden="true">Z</span>
+            <span>
+              <span class="brand-name">Siloz</span>
+              <span class="brand-subtitle">本机睡眠声音记录</span>
+            </span>
+          </a>
+          <nav class="nav" aria-label="页面导航">
+            <a href="./privacy.html">隐私协议</a>
+            <a href="./support.html" aria-current="page">技术支持</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero">
+          <p class="eyebrow">Support</p>
+          <h1>Siloz 技术支持</h1>
+          <p class="lead">这里整理了 Siloz 当前 iOS 版本的常见问题和排查步骤。Siloz 的录音、识别、日报、标签和隐私设置主要在设备本机完成，不会自动上传录音或报告。</p>
+          <div class="meta-row">
+            <span class="pill">最后更新：2026年6月9日</span>
+            <span>适用于 Siloz 当前 iOS 版本</span>
+          </div>
+          <div class="support-grid" aria-label="快速入口">
+            <div class="support-card">
+              <h3>录音无法开始</h3>
+              <p>检查麦克风权限、录音知情同意、存储空间和其他正在占用麦克风的 App。</p>
+            </div>
+            <div class="support-card">
+              <h3>没有生成日报</h3>
+              <p>停止录音后请等待本机分析完成；如果没有识别到有效片段，日报可能只显示已保存的录音记录。</p>
+            </div>
+            <div class="support-card">
+              <h3>想清理数据</h3>
+              <p>进入“设置 - 隐私与安全”，可以调整保留时间、清空本机录音或重置本机数据。</p>
+            </div>
+            <div class="support-card">
+              <h3>需要人工支持</h3>
+              <p>请通过 App Store 产品页提供的开发者联系方式联系，并附上设备、系统和复现步骤。</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="content-grid">
+          <aside class="toc" aria-label="目录">
+            <p class="toc-title">目录</p>
+            <a href="#recording">录音问题</a>
+            <a href="#analysis">日报与分析</a>
+            <a href="#privacy">隐私与数据</a>
+            <a href="#automation">自动化与后台</a>
+            <a href="#playback">播放与声音档案</a>
+            <a href="#contact">联系支持</a>
+          </aside>
+
+          <article class="content">
+            <section class="section" id="recording">
+              <h2>录音问题</h2>
+              <h3>无法开始录音</h3>
+              <ol>
+                <li>在 iOS“设置 - 隐私与安全性 - 麦克风”中确认 Siloz 已获得麦克风权限。</li>
+                <li>回到 Siloz，确认已经完成“录音知情同意”。关闭该确认后，Siloz 不会开始录音。</li>
+                <li>确认设备有足够电量和存储空间，并关闭其他正在使用麦克风的 App。</li>
+                <li>如果正在使用蓝牙耳机或外接麦克风，先断开外设再重试，或改用手机麦克风。</li>
+              </ol>
+              <h3>录音中断或没有声音</h3>
+              <p>录音可能因系统音频中断、设备休眠策略、电量、存储空间、蓝牙路由变化或硬件差异而中断。Siloz 会尽量保存已经记录的内容，并在可行时进行本机分析。</p>
+            </section>
+
+            <section class="section" id="analysis">
+              <h2>日报与分析</h2>
+              <p>Siloz 在录音结束后进行本机分析。分析完成后，你可以在“日报”中查看记录总时长、呼噜值、分贝、声音片段和趋势信息。</p>
+              <ul>
+                <li>如果日报为空，请先完成一次开始和停止录音。</li>
+                <li>如果录音已保存但没有声音片段，可能是本次录音没有检测到可用声音事件。</li>
+                <li>如果本机模型暂时无法完成分析，可以保留录音并稍后重试，或更新到后续版本。</li>
+              </ul>
+              <p class="notice">Siloz 的结果仅用于个人记录与趋势观察，不用于医疗诊断、治疗建议、疾病风险评估或急救提醒。</p>
+            </section>
+
+            <section class="section" id="privacy">
+              <h2>隐私与数据</h2>
+              <p>Siloz 当前版本不要求账号，不上传录音，不接入第三方统计 SDK。录音、声音档案、日报、标签和设置默认保存在本机 App 沙盒内。</p>
+              <ol>
+                <li>进入“设置 - 隐私与安全”可以开启 App 应用锁、隐私播放和离开应用后的内容遮蔽。</li>
+                <li>录音保留时间支持 1 天、3 天、7 天、30 天或手动保留。</li>
+                <li>“清空本机录音”会尽力删除 App 可访问范围内的本机录音文件。</li>
+                <li>“重置本机数据”会删除本机录音、声音档案、报告和设置；删除后无法在 App 内恢复。</li>
+              </ol>
+              <p>系统备份中已存在的副本可能不受 App 内删除影响。更多说明见 <a href="./privacy.html">Siloz 隐私协议</a>。</p>
+            </section>
+
+            <section class="section" id="automation">
+              <h2>自动化与后台</h2>
+              <p>Siloz 支持按你设置的录音偏好和使用状态进行本地评估。当前版本不会在 App 未运行时依赖外部系统触发器自动唤醒并开始录音；请先打开 Siloz，并按你的设置或手动操作开始记录。</p>
+              <ul>
+                <li>如果希望夜间持续记录，请确认 iOS 麦克风权限可用，并保持设备有足够电量。</li>
+                <li>低电量或设备限制可能影响录音时长和分析表现。</li>
+                <li>与白噪音或播客共存时，实际效果取决于当前音频路由和系统策略。</li>
+              </ul>
+            </section>
+
+            <section class="section" id="playback">
+              <h2>播放与声音档案</h2>
+              <p>声音片段可用于回顾和纠正识别结果。你可以把误判片段标记为“不是鼾声”，Siloz 会保存本机误报记录，用于减少类似误判。</p>
+              <ul>
+                <li>声音档案是 10 秒本机样本，用于辅助区分你的声音；你可以随时删除并重新录入。</li>
+                <li>开启隐私播放后，伴侣或环境声音会被遮蔽处理；关闭隐私播放时，这类声音可能无法播放。</li>
+                <li>正在录音时，Siloz 可能暂不允许播放声音片段。</li>
+              </ul>
+            </section>
+
+            <section class="section" id="contact">
+              <h2>联系支持</h2>
+              <p>如需人工支持，请通过 App Store 产品页提供的开发者联系方式联系。为了更快定位问题，请尽量提供以下信息：</p>
+              <ul>
+                <li>设备型号、iOS 版本、Siloz 版本号。</li>
+                <li>问题出现的页面、操作步骤、是否能稳定复现。</li>
+                <li>是否正在使用蓝牙耳机、外接麦克风、白噪音或其他音频 App。</li>
+                <li>相关截图。除非你明确愿意分享，请不要发送包含私密声音的录音文件。</li>
+              </ul>
+              <div class="info-panel">
+                <strong>隐私提示：</strong>Siloz 不会自动上传诊断日志、录音或报告。你主动提供给开发者的材料将仅用于处理你提出的问题。
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <span>© 2026 Siloz. All rights reserved.</span>
+          <span class="footer-links">
+            <a href="./privacy.html">隐私协议</a>
+            <a href="./support.html">技术支持</a>
+          </span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
