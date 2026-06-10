@@ -1,34 +1,167 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en" data-page="support" data-locale="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Siloz 技术支持</title>
-    <meta name="description" content="Siloz 技术支持：录音权限、本机分析、隐私设置、数据清理和常见问题排查。">
-    <meta property="og:title" content="Siloz 技术支持">
-    <meta property="og:description" content="Siloz 录音、分析、隐私设置和数据清理的常见问题排查。">
+    <title>Siloz Support</title>
+    <meta name="description" content="Siloz support for recording permissions, on-device analysis, privacy settings, data cleanup, and common troubleshooting.">
+    <meta property="og:title" content="Siloz Support">
+    <meta property="og:description" content="Troubleshooting for Siloz recording, analysis, privacy settings, and data cleanup.">
     <meta property="og:type" content="website">
+    <script>
+      (function () {
+        var nav = window.navigator || {};
+        var preferred = nav.languages && nav.languages.length ? nav.languages[0] : nav.language || "";
+        var locale = /^zh\b/i.test(preferred) ? "zh-Hans" : "en";
+        document.documentElement.dataset.locale = locale;
+        document.documentElement.lang = locale;
+      })();
+    </script>
     <link rel="stylesheet" href="./styles.css">
+    <script src="./scripts.js" defer></script>
   </head>
   <body>
     <div class="site-shell">
       <header class="topbar">
         <div class="topbar-inner">
-          <a class="brand" href="./support.html" aria-label="Siloz 技术支持">
+          <a class="brand" href="./support.html" aria-label="Siloz">
             <span class="brand-mark" aria-hidden="true">Z</span>
             <span>
               <span class="brand-name">Siloz</span>
-              <span class="brand-subtitle">本机睡眠声音记录</span>
+              <span class="brand-subtitle">
+                <span class="i18n i18n-en">On-device sleep sound records</span>
+                <span class="i18n i18n-zh">本机睡眠声音记录</span>
+              </span>
             </span>
           </a>
-          <nav class="nav" aria-label="页面导航">
-            <a href="./privacy.html">隐私协议</a>
-            <a href="./support.html" aria-current="page">技术支持</a>
+          <nav class="nav" aria-label="Navigation">
+            <a href="./privacy.html">
+              <span class="i18n i18n-en">Privacy Policy</span>
+              <span class="i18n i18n-zh">隐私协议</span>
+            </a>
+            <a href="./support.html" aria-current="page">
+              <span class="i18n i18n-en">Support</span>
+              <span class="i18n i18n-zh">技术支持</span>
+            </a>
           </nav>
         </div>
       </header>
 
-      <main class="main">
+      <main class="main localized localized-en">
+        <section class="hero">
+          <p class="eyebrow">Support</p>
+          <h1>Siloz Support</h1>
+          <p class="lead">This page covers common issues and troubleshooting steps for the current iOS version of Siloz. Recording, recognition, daily reports, tags, and privacy settings are mainly handled on your device, and recordings or reports are not uploaded automatically.</p>
+          <div class="meta-row">
+            <span class="pill">Last updated: June 9, 2026</span>
+            <span>Applies to the current iOS version of Siloz</span>
+          </div>
+          <div class="support-grid" aria-label="Quick help">
+            <div class="support-card">
+              <h3>Recording will not start</h3>
+              <p>Check microphone permission, recording consent, available storage, and other apps that may be using the microphone.</p>
+            </div>
+            <div class="support-card">
+              <h3>No daily report</h3>
+              <p>After stopping a recording, wait for on-device analysis. If no valid clips are detected, the report may only show the saved recording record.</p>
+            </div>
+            <div class="support-card">
+              <h3>Clean up data</h3>
+              <p>Go to “Settings - Privacy & Safety” to adjust retention, clear local recordings, or reset local data.</p>
+            </div>
+            <div class="support-card">
+              <h3>Contact support</h3>
+              <p>Use the developer contact information on the App Store product page and include your device, system version, and steps to reproduce.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="content-grid">
+          <aside class="toc" aria-label="Table of contents">
+            <p class="toc-title">Contents</p>
+            <a href="#recording-en">Recording</a>
+            <a href="#analysis-en">Reports and Analysis</a>
+            <a href="#privacy-en">Privacy and Data</a>
+            <a href="#automation-en">Automation and Background</a>
+            <a href="#playback-en">Playback and Sound Profile</a>
+            <a href="#contact-en">Contact</a>
+          </aside>
+
+          <article class="content">
+            <section class="section" id="recording-en">
+              <h2>Recording Issues</h2>
+              <h3>Recording cannot start</h3>
+              <ol>
+                <li>In iOS “Settings - Privacy & Security - Microphone”, confirm that Siloz has microphone permission.</li>
+                <li>Return to Siloz and confirm that recording consent has been completed. If consent is turned off, Siloz will not start recording.</li>
+                <li>Confirm that the device has enough battery and storage, and close other apps that are using the microphone.</li>
+                <li>If you are using Bluetooth headphones or an external microphone, disconnect the accessory and try again, or use the phone microphone.</li>
+              </ol>
+              <h3>Recording stops or has no sound</h3>
+              <p>Recording may be interrupted by system audio interruptions, device sleep behavior, battery level, storage, Bluetooth route changes, or hardware differences. Siloz will try to save the content already recorded and analyze it locally when feasible.</p>
+            </section>
+
+            <section class="section" id="analysis-en">
+              <h2>Daily Reports and Analysis</h2>
+              <p>Siloz performs on-device analysis after recording stops. When analysis is complete, you can review total recorded duration, snore score, decibels, sound clips, and trends in “Daily”.</p>
+              <ul>
+                <li>If Daily is empty, complete one start-and-stop recording first.</li>
+                <li>If the recording was saved but no sound clips appear, this recording may not contain valid sound events.</li>
+                <li>If the on-device model cannot complete analysis, keep the recording and try again later, or update to a later version.</li>
+              </ul>
+              <p class="notice">Siloz results are for personal records and trend observation only. They are not medical diagnosis, treatment advice, disease-risk assessment, or emergency alerts.</p>
+            </section>
+
+            <section class="section" id="privacy-en">
+              <h2>Privacy and Data</h2>
+              <p>The current version of Siloz does not require an account, does not upload recordings, and does not include third-party analytics SDKs. Recordings, sound profiles, daily reports, tags, and settings are stored in the local app sandbox by default.</p>
+              <ol>
+                <li>Go to “Settings - Privacy & Safety” to enable app lock, privacy playback, and content masking after leaving the app.</li>
+                <li>Recording retention supports 1 day, 3 days, 7 days, 30 days, or manual retention.</li>
+                <li>“Clear local recordings” will try to delete local recording files that the app can access.</li>
+                <li>“Reset local data” deletes local recordings, sound profiles, reports, and settings. Deleted data cannot be restored inside the app.</li>
+              </ol>
+              <p>Copies already stored in system backups may not be affected by deletion inside the app. See the <a href="./privacy.html">Siloz Privacy Policy</a> for more details.</p>
+            </section>
+
+            <section class="section" id="automation-en">
+              <h2>Automation and Background Recording</h2>
+              <p>Siloz can evaluate your recording preferences and app state locally. The current version does not rely on external system triggers to wake the app and start recording when the app is not running. Please open Siloz first, then start recording manually or according to your settings.</p>
+              <ul>
+                <li>For overnight recording, confirm that iOS microphone permission is available and the device has enough battery.</li>
+                <li>Low battery or device restrictions may affect recording duration and analysis behavior.</li>
+                <li>When used alongside white noise or podcasts, behavior depends on the current audio route and system policy.</li>
+              </ul>
+            </section>
+
+            <section class="section" id="playback-en">
+              <h2>Playback and Sound Profile</h2>
+              <p>Sound clips can be used to review and correct recognition results. You can mark a false-detected clip as “not snore”; Siloz saves a local false-detection record to reduce similar mistakes.</p>
+              <ul>
+                <li>The sound profile is a 10-second local sample used to help distinguish your voice. You can delete and re-record it at any time.</li>
+                <li>When privacy playback is enabled, companion or ambient sounds are masked. When privacy playback is disabled, these sounds may not be playable.</li>
+                <li>While recording is in progress, Siloz may temporarily block sound clip playback.</li>
+              </ul>
+            </section>
+
+            <section class="section" id="contact-en">
+              <h2>Contact Support</h2>
+              <p>For human support, please use the developer contact information provided on the App Store product page. To help locate the issue faster, include:</p>
+              <ul>
+                <li>Device model, iOS version, and Siloz version.</li>
+                <li>The page where the issue appears, operation steps, and whether it can be reproduced consistently.</li>
+                <li>Whether you are using Bluetooth headphones, an external microphone, white noise, or another audio app.</li>
+                <li>Relevant screenshots. Unless you clearly choose to share them, please do not send recordings that contain private sounds.</li>
+              </ul>
+              <div class="info-panel">
+                <strong>Privacy note:</strong> Siloz does not automatically upload diagnostic logs, recordings, or reports. Materials you actively provide to the developer will be used only to handle the issue you raised.
+              </div>
+            </section>
+          </article>
+        </div>
+      </main>
+
+      <main class="main localized localized-zh">
         <section class="hero">
           <p class="eyebrow">Support</p>
           <h1>Siloz 技术支持</h1>
@@ -60,16 +193,16 @@
         <div class="content-grid">
           <aside class="toc" aria-label="目录">
             <p class="toc-title">目录</p>
-            <a href="#recording">录音问题</a>
-            <a href="#analysis">日报与分析</a>
-            <a href="#privacy">隐私与数据</a>
-            <a href="#automation">自动化与后台</a>
-            <a href="#playback">播放与声音档案</a>
-            <a href="#contact">联系支持</a>
+            <a href="#recording-zh">录音问题</a>
+            <a href="#analysis-zh">日报与分析</a>
+            <a href="#privacy-zh">隐私与数据</a>
+            <a href="#automation-zh">自动化与后台</a>
+            <a href="#playback-zh">播放与声音档案</a>
+            <a href="#contact-zh">联系支持</a>
           </aside>
 
           <article class="content">
-            <section class="section" id="recording">
+            <section class="section" id="recording-zh">
               <h2>录音问题</h2>
               <h3>无法开始录音</h3>
               <ol>
@@ -82,7 +215,7 @@
               <p>录音可能因系统音频中断、设备休眠策略、电量、存储空间、蓝牙路由变化或硬件差异而中断。Siloz 会尽量保存已经记录的内容，并在可行时进行本机分析。</p>
             </section>
 
-            <section class="section" id="analysis">
+            <section class="section" id="analysis-zh">
               <h2>日报与分析</h2>
               <p>Siloz 在录音结束后进行本机分析。分析完成后，你可以在“日报”中查看记录总时长、呼噜值、分贝、声音片段和趋势信息。</p>
               <ul>
@@ -93,7 +226,7 @@
               <p class="notice">Siloz 的结果仅用于个人记录与趋势观察，不用于医疗诊断、治疗建议、疾病风险评估或急救提醒。</p>
             </section>
 
-            <section class="section" id="privacy">
+            <section class="section" id="privacy-zh">
               <h2>隐私与数据</h2>
               <p>Siloz 当前版本不要求账号，不上传录音，不接入第三方统计 SDK。录音、声音档案、日报、标签和设置默认保存在本机 App 沙盒内。</p>
               <ol>
@@ -105,7 +238,7 @@
               <p>系统备份中已存在的副本可能不受 App 内删除影响。更多说明见 <a href="./privacy.html">Siloz 隐私协议</a>。</p>
             </section>
 
-            <section class="section" id="automation">
+            <section class="section" id="automation-zh">
               <h2>自动化与后台</h2>
               <p>Siloz 支持按你设置的录音偏好和使用状态进行本地评估。当前版本不会在 App 未运行时依赖外部系统触发器自动唤醒并开始录音；请先打开 Siloz，并按你的设置或手动操作开始记录。</p>
               <ul>
@@ -115,7 +248,7 @@
               </ul>
             </section>
 
-            <section class="section" id="playback">
+            <section class="section" id="playback-zh">
               <h2>播放与声音档案</h2>
               <p>声音片段可用于回顾和纠正识别结果。你可以把误判片段标记为“不是鼾声”，Siloz 会保存本机误报记录，用于减少类似误判。</p>
               <ul>
@@ -125,7 +258,7 @@
               </ul>
             </section>
 
-            <section class="section" id="contact">
+            <section class="section" id="contact-zh">
               <h2>联系支持</h2>
               <p>如需人工支持，请通过 App Store 产品页提供的开发者联系方式联系。为了更快定位问题，请尽量提供以下信息：</p>
               <ul>
@@ -146,8 +279,14 @@
         <div class="footer-inner">
           <span>© 2026 Siloz. All rights reserved.</span>
           <span class="footer-links">
-            <a href="./privacy.html">隐私协议</a>
-            <a href="./support.html">技术支持</a>
+            <a href="./privacy.html">
+              <span class="i18n i18n-en">Privacy Policy</span>
+              <span class="i18n i18n-zh">隐私协议</span>
+            </a>
+            <a href="./support.html">
+              <span class="i18n i18n-en">Support</span>
+              <span class="i18n i18n-zh">技术支持</span>
+            </a>
           </span>
         </div>
       </footer>

@@ -36,6 +36,21 @@ a {
   color: inherit;
 }
 
+.i18n,
+.localized {
+  display: none;
+}
+
+html[data-locale="en"] .i18n-en,
+html[data-locale="zh-Hans"] .i18n-zh {
+  display: inline;
+}
+
+html[data-locale="en"] .localized-en,
+html[data-locale="zh-Hans"] .localized-zh {
+  display: block;
+}
+
 .site-shell {
   min-height: 100vh;
   display: flex;
